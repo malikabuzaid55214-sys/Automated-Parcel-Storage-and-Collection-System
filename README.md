@@ -214,7 +214,7 @@ Although the current system successfully automates parcel delivery and collectio
 
 **Malik Abuzaid Abdalla**  
 *Mechatronics Engineering Student*  
-Faculty of Electronic Engineering Technology  
+Faculty of Electrical Engineering & Technology  
 Universiti Malaysia Perlis (UniMAP)
 
 ---
